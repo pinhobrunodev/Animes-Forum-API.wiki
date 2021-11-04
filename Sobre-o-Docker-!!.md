@@ -32,6 +32,7 @@
 - Criando o Dockerfile :
 
   1- Crie um arquivo Dockerfile
+
   2-Cole esse código : 
 
 ```
