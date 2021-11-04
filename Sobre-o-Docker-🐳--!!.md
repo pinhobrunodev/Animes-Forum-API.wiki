@@ -1,3 +1,8 @@
+
+### Segue a forma como utilizei o Docker para "rodar" o projeto 
+
+ps: Sugestões de melhoria são sempre bem-vindas !! ❤️ 
+
 - Criar rede docker para o sistema : 
 
  <code>docker network create animes-forum-net</code>
