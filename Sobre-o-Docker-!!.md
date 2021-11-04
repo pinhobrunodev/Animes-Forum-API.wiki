@@ -1,4 +1,4 @@
-- Criar rede docker para sistema : 
+- Criar rede docker para o sistema : 
 
  <code>docker network create animes-forum-net</code>
  
