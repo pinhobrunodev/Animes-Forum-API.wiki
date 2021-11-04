@@ -1,7 +1,9 @@
 
 ### Segue a forma como utilizei o Docker para "rodar" o projeto 
 
-ps: Sugestões de melhoria são sempre bem-vindas !! ❤️ 
+ps: Sugestões de melhorias são sempre bem-vindas !! ❤️ 
+
+#
 
 - Criar rede docker para o sistema : 
 
