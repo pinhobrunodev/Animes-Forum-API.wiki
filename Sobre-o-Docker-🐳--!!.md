@@ -60,6 +60,11 @@ ENTRYPOINT ["java","-jar","/animes-forum.jar"]
 <code>docker run -p 8080:8080 --network animes-forum-net animes-forum:v1</code>
 
 
+ #
+      
+<p align="center">Made with <g-emoji class="g-emoji" alias="green_heart" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/1f49a.png">💚</g-emoji> by Bruno Pinho</p>
+      
+ #
 
 
 
