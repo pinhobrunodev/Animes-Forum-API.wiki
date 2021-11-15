@@ -57,6 +57,8 @@ ENTRYPOINT ["java","-jar","/animes-forum.jar"]
 
 - Rodando um Container da nossa aplicação no Docker com a Imagem que sofreu Build (  Etapa de cima ) : 
 
+OBS: <code> Lembre-se de deixar o perfil ativo no ''application.properties'' como ''dev'' </code>
+
 <code>docker run -p 8080:8080 --network animes-forum-net animes-forum:v1</code>
 
 
